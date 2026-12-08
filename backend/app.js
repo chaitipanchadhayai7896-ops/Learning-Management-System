@@ -6,7 +6,7 @@ import cookieparser from "cookie-parser";
 import router from "./Routes/image.routers.js";
 import adminRoutes from "./Routes/admin.routers.js";
 import teacherRoutes from "./Routes/course.routers.js";
-import { ISTDate } from "./utils/ist.date.js";
+import { ISTDate } from "./utils/IST.Date.js";
 
 const app = express();
 
