@@ -1,0 +1,193 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.teacher-login-page {
+    min-height: 100vh;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.teacher-login-container {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* Header */
+
+.teacher-login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.teacher-login-header h1 {
+    font-size: 27px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.teacher-login-header p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Input Fields */
+
+.teacher-input-group {
+    margin-bottom: 20px;
+}
+
+.teacher-input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.teacher-input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.teacher-input-group input:focus {
+    border-color: #16a34a;
+}
+
+/* Password */
+
+.teacher-password-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+}
+
+.teacher-password-box:focus-within {
+    border-color: #16a34a;
+}
+
+.teacher-password-box input {
+    border: none;
+}
+
+.teacher-password-box input:focus {
+    border: none;
+}
+
+.teacher-password-box button {
+    border: none;
+    background: white;
+    color: #16a34a;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Login Options */
+
+.teacher-login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 25px;
+    font-size: 12px;
+}
+
+.teacher-login-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #475569;
+}
+
+.teacher-forgot-btn {
+    border: none;
+    background: none;
+    color: #16a34a;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Login Button */
+
+.teacher-login-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #16a34a;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.teacher-login-btn:hover {
+    background: #15803d;
+}
+
+/* Signup */
+
+.teacher-signup-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.teacher-signup-section button {
+    border: none;
+    background: none;
+    color: #16a34a;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Back */
+
+.teacher-back-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.teacher-back-section button {
+    border: none;
+    background: none;
+    color: #475569;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+.teacher-login-footer {
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 18px;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+    .teacher-login-container {
+        padding: 25px 20px;
+    }
+}

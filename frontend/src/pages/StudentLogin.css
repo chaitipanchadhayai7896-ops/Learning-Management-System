@@ -1,0 +1,190 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.student-login-page {
+    min-height: 100vh;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.student-login-container {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* Header */
+
+.student-login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.student-login-header h1 {
+    font-size: 27px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.student-login-header p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Input Fields */
+
+.student-input-group {
+    margin-bottom: 20px;
+}
+
+.student-input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.student-input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.student-input-group input:focus {
+    border-color: #2563eb;
+}
+
+/* Password */
+
+.student-password-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+}
+
+.student-password-box:focus-within {
+    border-color: #2563eb;
+}
+
+.student-password-box input {
+    border: none;
+}
+
+.student-password-box input:focus {
+    border: none;
+}
+
+.student-password-box button {
+    border: none;
+    background: white;
+    color: #2563eb;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Login Options */
+
+.student-login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 25px;
+    font-size: 12px;
+}
+
+.student-login-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #475569;
+}
+
+.student-login-options a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+/* Login Button */
+
+.student-login-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.student-login-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Signup */
+
+.student-signup-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.student-signup-section button {
+    border: none;
+    background: none;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Back */
+
+.student-back-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.student-back-section button {
+    border: none;
+    background: none;
+    color: #475569;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+.student-login-footer {
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 18px;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+    .student-login-container {
+        padding: 25px 20px;
+    }
+}

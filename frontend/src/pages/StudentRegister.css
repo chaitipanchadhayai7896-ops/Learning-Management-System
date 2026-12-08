@@ -1,0 +1,155 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.student-register-page {
+    min-height: 100vh;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.student-register-container {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* Header */
+
+.student-register-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.student-register-header h1 {
+    color: #1e293b;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.student-register-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Input Groups */
+
+.student-register-group {
+    margin-bottom: 20px;
+}
+
+.student-register-group label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.student-register-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.student-register-group input:focus {
+    border-color: #2563eb;
+}
+
+/* Show Password */
+
+.student-show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0 22px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.student-show-password input {
+    cursor: pointer;
+}
+
+/* Register Button */
+
+.student-register-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.student-register-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Login Footer */
+
+.student-register-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.student-register-footer button {
+    border: none;
+    background: none;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Back Button */
+
+.student-register-bottom {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.student-register-bottom button {
+    border: none;
+    background: none;
+    color: #475569;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Copyright */
+
+.student-register-copyright {
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 18px;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+    .student-register-container {
+        padding: 25px 20px;
+    }
+}
